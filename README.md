@@ -45,6 +45,7 @@
 <a href="https://www.certora.com/"><img src="https://raw.githubusercontent.com/SAMIR897/SAMIR897/main/tools/certora.svg" alt="Certora" width="90" height="72"/></a>
 <a href="https://tenderly.co/"><img src="https://raw.githubusercontent.com/SAMIR897/SAMIR897/main/tools/tenderly.svg" alt="Tenderly" width="90" height="72"/></a>
 <a href="https://etherscan.io/"><img src="https://raw.githubusercontent.com/SAMIR897/SAMIR897/main/tools/etherscan.svg" alt="Etherscan" width="90" height="72"/></a>
+<a href="https://solscan.io/"><img src="https://raw.githubusercontent.com/SAMIR897/SAMIR897/main/tools/solscan.svg" alt="Solscan" width="90" height="72"/></a>
 <a href="https://chain.link/"><img src="https://raw.githubusercontent.com/SAMIR897/SAMIR897/main/tools/chainlink.svg" alt="Chainlink" width="90" height="72"/></a>
 <a href="https://remix.ethereum.org/"><img src="https://raw.githubusercontent.com/SAMIR897/SAMIR897/main/tools/remix-ide.svg" alt="Remix IDE" width="90" height="72"/></a>
 </p>
