@@ -7,7 +7,7 @@
 </div>
 
 <div align="center">
-  <p>
+  <p>ls
     I'm a <b>security-first blockchain engineer</b> who finds logic flaws in smart contracts and builds secure decentralized infrastructure.
   </p>
   <p>
@@ -25,7 +25,7 @@
 
 <p align="center">
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=rust,solidity,py,ts,bash,nextjs,nodejs,docker,github,kali,arch" alt="Languages and stack" />
+  <img src="https://skillicons.dev/icons?i=rust,solidity,py,ts,bash,neovim,nextjs,nodejs,docker,github,kali,apple,arch,windows" alt="Languages and stack" />
 </a>
 </p>
 
