@@ -7,7 +7,7 @@
 </div>
 
 <div align="center">
-  <p>ls
+  <p>
     I'm a <b>security-first blockchain engineer</b> who finds logic flaws in smart contracts and builds secure decentralized infrastructure.
   </p>
   <p>
@@ -64,6 +64,7 @@
 <a href="https://www.kali.org/tools/hydra/"><img src="https://raw.githubusercontent.com/SAMIR897/SAMIR897/main/tools/hydra.svg" alt="Hydra" width="90" height="72"/></a>
 <a href="https://www.kali.org/tools/hashcat/"><img src="https://raw.githubusercontent.com/SAMIR897/SAMIR897/main/tools/hashcat.svg" alt="Hashcat" width="90" height="72"/></a>
 <a href="https://www.metasploit.com/"><img src="https://raw.githubusercontent.com/SAMIR897/SAMIR897/main/tools/metasploit.svg" alt="Metasploit" width="90" height="72"/></a>
+<a href="https://www.wireshark.org/"><img src="https://raw.githubusercontent.com/SAMIR897/SAMIR897/main/tools/wireshark.svg" alt="Wireshark" width="90" height="72"/></a>
 <a href="https://www.openwall.com/john/"><img src="https://raw.githubusercontent.com/SAMIR897/SAMIR897/main/tools/john.svg" alt="John the Ripper" width="90" height="72"/></a>
 </p>
 
